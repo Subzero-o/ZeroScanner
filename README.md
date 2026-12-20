@@ -1,6 +1,6 @@
 # ZeroScanner
 
-**ZeroScanner** is a lightweight Bash-based TCP connectivity checker for Kali Linux and other Linux distributions. It checks a short list of common TCP ports on **one private IPv4 host**, displays the results in the terminal, and saves TXT and CSV reports.
+**ZeroScanner** is a lightweight Bash-based TCP connectivity checker. It checks a short list of common TCP ports on **one private IPv4 host**, displays the results in the terminal, and saves TXT and CSV reports.
 
 > Use ZeroScanner only on systems and networks you own or have explicit permission to assess.
 
