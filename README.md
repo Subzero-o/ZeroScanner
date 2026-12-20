@@ -32,6 +32,16 @@ chmod +x ZeroScanner.sh
 ```
 
 Replace `YOUR-USERNAME` with your GitHub username.
+## Screenshots
+
+### Startup Interface
+![Startup](screenshots/01-startup.jpg)
+
+### Live Scan
+![Scanning](screenshots/02-scan-progress.jpg)
+
+### Scan Results
+![Results](screenshots/03-scan-results.jpg)
 
 ## Usage
 
