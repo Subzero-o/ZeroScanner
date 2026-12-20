@@ -35,13 +35,13 @@ Replace `YOUR-USERNAME` with your GitHub username.
 ## Screenshots
 
 ### Startup Interface
-![Startup](screenshots/01-startup.jpg)
+![Startup](https://github.com/Subzero-o/ZeroScanner/blob/main/screenshots/Screenshot_20261220_182039_Termux.jpg)
 
 ### Live Scan
-![Scanning](screenshots/02-scan-progress.jpg)
+![Scanning](https://github.com/Subzero-o/ZeroScanner/blob/main/screenshots/Screenshot_20261220_182055_Termux.jpg)
 
 ### Scan Results
-![Results](screenshots/03-scan-results.jpg)
+![Results](https://github.com/Subzero-o/ZeroScanner/blob/main/screenshots/Screenshot_20261220_182103_Termux.jpg)
 
 ## Usage
 
