@@ -112,15 +112,6 @@ ZeroScanner-reports/
 
 The timestamp in actual filenames will reflect the time the scan runs.
 
-## Safety and scope
-
-ZeroScanner intentionally accepts only a single RFC1918 private IPv4 address:
-
-- `10.0.0.0/8`
-- `172.16.0.0/12`
-- `192.168.0.0/16`
-
-This restriction is a guardrail, not proof that you have permission. Only scan devices and networks you own or are explicitly authorized to test. Do not use the tool to probe public systems or networks belonging to others.
 
 ## Roadmap
 
