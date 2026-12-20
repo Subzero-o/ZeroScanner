@@ -1,0 +1,10 @@
+# Generated scan reports
+ZeroScanner-reports/
+reports/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
