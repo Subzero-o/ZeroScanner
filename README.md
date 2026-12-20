@@ -54,7 +54,7 @@ Show help:
 Scan one private lab host:
 
 ```bash
-./ZeroScanner.sh 192.168.1.10
+./ZeroScanner.sh 
 ```
 
 Choose a report directory:
