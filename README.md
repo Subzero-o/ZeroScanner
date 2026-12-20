@@ -112,15 +112,6 @@ ZeroScanner-reports/
 
 The timestamp in actual filenames will reflect the time the scan runs.
 
-
-## Roadmap
-
-- [x] v1.0 — Basic TCP checks and text report
-- [x] v2.0 — Terminal styling, progress display, CSV export, configurable timeout
-- [ ] v2.1 — Automated tests and improved error handling
-- [ ] v2.2 — Optional user-defined port list with strict validation
-- [ ] v3.0 — Additional authorized-lab diagnostics
-
 ## Contributing
 
 Bug reports and improvements are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
